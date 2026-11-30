@@ -35,7 +35,7 @@ Each argument is `TYPE:LEVEL:COUNT`, with `TYPE` either `normal` or
 The table lists every panel with its level, its position (`x,y` is the
 panel's bottom-left tile, with y counting upwards), its neighbours, and its base and boosted output.
 
-## How it works
+# How it works
 
 The scope of this script is to optimise the total solar panel output with the upgrade 'solar array'.
 This script does not take into consideration station coverage/belt routing limits on the shape. Packing shapes into irregular regions with obstacles is generally NP-hard.
