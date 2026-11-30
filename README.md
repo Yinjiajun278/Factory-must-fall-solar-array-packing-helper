@@ -6,7 +6,9 @@
 cd [directory]
 ```
 Then press enter to run this command
+
 Where directory is the folder solar_packing.py lies in. Click the file explorer address at the top, copy it in place of the directory
+
 3. Copy into the console and run
 ```
 pip install -r requirements.txt
@@ -38,11 +40,17 @@ panel's bottom-left tile, with y counting upwards), its neighbours, and its base
 # How it works
 
 The scope of this script is to optimise the total solar panel output with the upgrade 'solar array'.
+
 This script does not take into consideration station coverage/belt routing limits on the shape. Packing shapes into irregular regions with obstacles is generally NP-hard.
+
 An exact LIP solve is too slow, so a heuristic method is used. The optimality of the result cannot be guaranteed.
+
 It works by separating the problem into two steps: optimise for the maximum number of adjacencies, then assign the building levels based on the number of adjacencies. 
+
 The geometric optimisation is done in the following way:
+
 1. Build an initial layout greedily
 2. Anneal the panels with random restarts. This mostly involves moving a panel to a new legal spot
+
 By default, 4 seeds are attempted in paralle, the best result is kept. This choice only depends on the number of fast cores in your computer.
 For 6 or fewer panel, a mixed-integer linear programming method is used instead to find the exact solution.
