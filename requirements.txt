@@ -1,0 +1,6 @@
+# Solar panel packing - Python packages (Python 3.9 or newer).
+# tkinter is also needed for the window; it ships with Python on
+# Windows and macOS (on Linux: sudo apt install python3-tk or similar).
+numpy>=1.21
+scipy>=1.9      # scipy.optimize.milp (the HiGHS integer programme solver)
+pillow>=9.0
